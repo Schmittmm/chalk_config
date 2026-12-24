@@ -1,0 +1,23 @@
+title = "Chalk  /  QWERTZ  /  macOS"
+host = "de-mac"
+keymap = "config/chalk.keymap"
+size = 14
+
+[legends]
+"&bapp_periph" = "icon:battery-60"
+"&br_up_dn" = ["icon:sun", "±"]
+"&kp LC(UP)" = "icon:view-dashboard-outline"
+"&kp LG(LS(N4))" = "icon:crop-free"
+
+[layers.lower_layer]
+text = "Hold Lower for numbers, media and arrows. S opens Mission Control, X captures a selection."
+
+[layers.raise_layer]
+text = "Hold Raise for symbols. Ä shows battery levels, right Shift unlocks ZMK Studio."
+
+[layers.function_layer]
+icon = "icon:function-variant"
+text = "Hold Lower and Raise together for F1–F13."
+
+[combos.reset]
+text = "Press Command and Option together to enter the dongle bootloader."
